@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "kovan": {
+      "url": "https://www.kovan-ai.com/api/mcp/personal"
+    }
+  }
+}

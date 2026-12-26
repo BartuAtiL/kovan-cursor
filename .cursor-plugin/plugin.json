@@ -1,0 +1,23 @@
+{
+  "name": "kovan-ai",
+  "displayName": "Kovan",
+  "version": "1.0.0",
+  "description": "Universal and compounding memory for AI assistants. Save a lesson once and reuse it as a project rule in Cursor and your other connected assistants.",
+  "author": {
+    "name": "Kovan AI",
+    "email": "hello@kovan-ai.com"
+  },
+  "homepage": "https://www.kovan-ai.com/mcp",
+  "repository": "https://github.com/BartuAtiL/kovan-cursor",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "context",
+    "rules",
+    "preferences",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
